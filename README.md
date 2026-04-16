@@ -43,7 +43,7 @@ dynamic-to-do-list-app/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/bhavishyaa18/dynamic-to-do-list-app.git
+git clone https://github.com/aarushisingh02/dynamic-to-do-list-app.git
 ```
 
 ### 2️⃣ Navigate to the project
@@ -85,7 +85,7 @@ This project is open-source and available under the **MIT License**.
 
 ## 👨‍💻 Author
 
-**Bhavishya**
+**AArushi**
 💼 Software Engineer
 🚀 Passionate about building useful web applications
 
